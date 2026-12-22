@@ -1,0 +1,260 @@
+
+/* Main application layout */
+.app-layout {
+    display: flex;
+    min-height: 100vh;
+    background-color: #f8f9fc;
+    color: #252336;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background-color: white;
+    border-right: 1px solid #e5e5e5;
+    color: #252336;
+}
+
+/* Sidebar heading */
+.sidebar h4 {
+    color: #7057d9;
+    font-weight: bold;
+}
+
+/* Sidebar links */
+.sidebar .nav-link {
+    color: #777777;
+    padding: 12px 15px;
+    margin-bottom: 8px;
+    border-radius: 8px;
+    text-decoration: none;
+}
+
+/* Active link */
+.sidebar .nav-link.active {
+    background-color: #f1edff;
+    color: #7057d9;
+    font-weight: bold;
+}
+
+/* Hover effect */
+.sidebar .nav-link:hover {
+    background-color: #f1edff;
+    color: #7057d9;
+}
+
+/* Main content */
+.main-content {
+    flex: 1;
+    min-width: 0;
+}
+
+/* Navbar */
+.navbar {
+    background-color: white;
+    border-bottom: 1px solid #e5e5e5;
+    color: #252336;
+}
+
+/* Dashboard */
+.dashboard-content {
+    background-color: #f8f9fc;
+    min-height: calc(100vh - 65px);
+    color: #252336;
+}
+
+/* Dashboard cards */
+.dashboard-content .card {
+    background-color: white;
+    color: #252336;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+}
+
+
+/* ========================= */
+/* DARK MODE */
+/* ========================= */
+
+/* Main layout */
+.dark-mode {
+    background-color: #181824;
+    color: white;
+}
+
+/* Sidebar */
+.dark-mode .sidebar {
+    background-color: #222230;
+    border-right: 1px solid #383847;
+    color: white;
+}
+
+/* Sidebar links */
+.dark-mode .sidebar .nav-link {
+    color: #c0c0ce;
+}
+
+/* Active and hover links */
+.dark-mode .sidebar .nav-link.active,
+.dark-mode .sidebar .nav-link:hover {
+    background-color: #38334f;
+    color: #b9a7ff;
+}
+
+/* Navbar */
+.dark-mode .navbar {
+    background-color: #222230;
+    border-bottom: 1px solid #383847;
+    color: white;
+}
+
+/* Dashboard */
+.dark-mode .dashboard-content {
+    background-color: #181824;
+    color: white;
+}
+
+/* Dashboard cards */
+.dark-mode .dashboard-content .card {
+    background-color: #222230;
+    color: white;
+    border: 1px solid #383847;
+}
+
+
+/* Dark Mode - Tables */
+
+.dark-mode .table {
+    background-color: #222230;
+    color: white;
+    border-color: #383847;
+}
+
+.dark-mode .table th,
+.dark-mode .table td {
+    background-color: #222230;
+    color: white;
+    border-color: #383847;
+}
+
+/* Dark Mode - Input Fields */
+
+.dark-mode input,
+.dark-mode select,
+.dark-mode textarea,
+.dark-mode .form-control,
+.dark-mode .form-select {
+    background-color: #222230;
+    color: white;
+    border-color: #454557;
+}
+
+/* Input placeholder */
+.dark-mode input::placeholder,
+.dark-mode textarea::placeholder {
+    color: #aaaaaa;
+}
+
+/* Input focus */
+.dark-mode .form-control:focus,
+.dark-mode .form-select:focus {
+    background-color: #222230;
+    color: white;
+    border-color: #7057d9;
+    box-shadow: 0 0 0 0.2rem rgba(112, 87, 217, 0.2);
+}
+
+/* Dark Mode - Search Button */
+
+.dark-mode .btn-outline-primary {
+    color: #b9a7ff;
+    border-color: #7057d9;
+}
+
+.dark-mode .btn-outline-primary:hover {
+    background-color: #7057d9;
+    color: white;
+}
+
+
+/* Dark Mode muted text */
+.dark-mode .text-muted {
+    color: #aaaaaa !important;
+}
+
+
+
+/* Login Page */
+
+.login-container {
+    min-height: 100vh;
+    width: 100%;
+
+    display: flex;
+    justify-content: left start;
+    align-items: center;
+     padding-left: 100px;
+
+    background-image: url("./assets/loginpage1.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.login-card {
+    width: 400px;
+    max-width: 90%;
+    padding: 30px;
+    background-color: white;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Signup Page */
+
+.signup-container {
+    min-height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 100px;
+
+    background-image: url("./assets/loginpage1.jpeg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.signup-card {
+    width: 400px;
+    max-width: 90%;
+    padding: 30px;
+    background-color: white;
+    border: none;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Sidebar */
+
+.sidebar {
+    width: 250px;
+    min-height: 100vh;
+    background-image: url("./assets/sidebar-image.png");
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+    color: #252336;
+    padding: 20px;
+}
+
+.navbar {
+    background-image: url("./assets/navbar-image2.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}

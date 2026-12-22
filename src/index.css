@@ -1,0 +1,56 @@
+
+/* Global CSS Reset */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  background-color: #f8f9fc;
+  color: #252336;
+}
+
+/* Theme Variables */
+
+:root {
+  --primary-color: #7057d9;
+  --primary-light: #f1edff;
+
+  --background-color: #f8f9fc;
+  --card-background: #ffffff;
+
+  --text-primary: #252336;
+  --text-secondary: #858397;
+
+  --border-color: #ecebf2;
+
+  --income-color: #16a36a;
+  --expense-color: #e05252;
+}
+
+/* Dark Theme */
+
+.dark-theme {
+  --primary-color: #a18aff;
+  --primary-light: #30264e;
+
+  --background-color: #171625;
+  --card-background: #222132;
+
+  --text-primary: #f5f4fa;
+  --text-secondary: #aaa7bd;
+
+  --border-color: #373449;
+
+  --income-color: #42c98a;
+  --expense-color: #ff7373;
+}
+
+body {
+  background-color: var(--background-color);
+  color: var(--text-primary);
+  transition: background-color 0.3s, color 0.3s;
+}
