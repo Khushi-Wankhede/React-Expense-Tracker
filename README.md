@@ -1,63 +1,87 @@
-React Expense Tracker
+# 💰 React Expense Tracker
 
-A modern and user-friendly Expense Tracker application built using React.js to manage daily income and expenses efficiently.
+<p align="center">
+  A modern and user-friendly expense tracking application built with React.js.
+  <br />
+  Manage your income, expenses and transactions in one place.
+</p>
 
-Features
+<p align="center">
+  <img src="https://img.shields.io/badge/React-2026-blue?logo=react" />
+  <img src="https://img.shields.io/badge/JavaScript-ES6-yellow?logo=javascript" />
+  <img src="https://img.shields.io/badge/Bootstrap-5-purple?logo=bootstrap" />
+  <img src="https://img.shields.io/badge/Storage-LocalStorage-green" />
+</p>
 
-User Registration and Login
+---
 
-User-specific transaction management
+## ✨ Features
 
-Add, Edit and Delete Transactions
+- 🔐 User Registration and Login
+- 👤 User-specific transaction management
+- ➕ Add new transactions
+- ✏️ Edit existing transactions
+- 🗑️ Delete transactions
+- 💰 Track income and expenses
+- 📊 Dashboard with income, expense and balance summaries
+- 🔎 Search and filter transactions
+- 📈 Interactive expense charts
+- 💾 Data persistence using LocalStorage
 
-Track Income and Expenses
+## 🛠️ Technologies Used
 
-Dashboard with Income, Expense and Balance Summary
+- **Frontend:** React.js
+- **Programming Language:** JavaScript
+- **Styling:** HTML5, CSS3, Bootstrap 5
+- **Routing:** React Router DOM
+- **Charts:** Recharts
+- **Data Storage:** Browser LocalStorage
+- **Build Tool:** Vite
 
-Search and Filter Transactions
+## 🚀 Getting Started
 
-Interactive Expense Charts
+Follow these steps to run the project locally.
 
-Data persistence using LocalStorage
+### 1. Clone the Repository
 
-Responsive and Clean User Interface
-
-Technologies Used
-
-React.js
-
-JavaScript
-
-HTML5
-
-CSS3
-
-Bootstrap 5
-
-React Router DOM
-
-Recharts
-
-LocalStorage
-
-Installation and Setup
-
-Clone the repository:
-
+```bash
 git clone https://github.com/Khushi-Wankhede/React-Expense-Tracker.git
+```
 
-Navigate to the project folder:
+### 2. Navigate to the Project Folder
 
+```bash
 cd React-Expense-Tracker
+```
 
-Install dependencies:
+### 3. Install Dependencies
 
+```bash
 npm install
+```
 
-Start the development server:
+### 4. Start the Development Server
 
+```bash
 npm run dev
+```
 
-Project Purpose
+Open the local URL displayed in your terminal to view the application.
+
+## 🎯 Project Purpose
+
+This project was developed to strengthen my practical knowledge of React.js, component-based architecture, state management, routing and LocalStorage.
+
+## 👩‍💻 Developer
+
+**Khushi Wankhede**
+
+- GitHub: [Khushi-Wankhede](https://github.com/Khushi-Wankhede)
+
+---
+
+<p align="center">
+  Made with ❤️ using React.js
+</p>
 
 This project was developed to practice React.js concepts, component-based development, state management, routing and working with LocalStorage.
