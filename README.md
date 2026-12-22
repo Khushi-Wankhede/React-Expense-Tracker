@@ -83,5 +83,3 @@ This project was developed to strengthen my practical knowledge of React.js, com
 <p align="center">
   React Expense Tracker | Built with React.js
 </p>
-
-This project was developed to practice React.js concepts, component-based development, state management, routing and working with LocalStorage.
